@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Profile Card</title>
+    <link href="styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+
+    <h1>🎨 Interactive Profile Card</h1>
+
+    <!-- ── Profile Card ── -->
+    <div class="profile-card">
+      <div class="avatar" id="avatar">?</div>
+      <div class="profile-name" id="profile-name">Your Name</div>
+      <div class="profile-title" id="profile-title">Web Developer</div>
+      <div class="profile-bio" id="profile-bio">Click "Update Name" to personalize this card. Try the theme toggle and the like button!</div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-number" id="like-count">0</div>
+          <div class="stat-label">Likes</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" id="visit-count">1</div>
+          <div class="stat-label">Visits</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" id="click-count">0</div>
+          <div class="stat-label">Clicks</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Controls ── -->
+    <div class="controls">
+      <div class="control-row">
+        <input type="text" id="name-input" placeholder="Enter your name...">
+        <button class="btn-update" id="update-btn">Update Name</button>
+      </div>
+      <button class="btn-theme" id="theme-btn">🌙 Toggle Theme</button>
+      <button class="btn-like" id="like-btn">❤️ Like This Profile</button>
+      <button class="btn-reset" id="reset-btn">🔄 Reset Everything</button>
+    </div>
+
+    <div class="status-bar" id="status">Ready — start clicking!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
